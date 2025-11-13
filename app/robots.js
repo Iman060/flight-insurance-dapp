@@ -1,0 +1,15 @@
+export default function robots() {
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://flyy.example.com';
+
+  return {
+    rules: [
+      {
+        userAgent: '*',
+        allow: '/',
+        disallow: ['/api/', '/_next/'],
+      },
+    ],
+    sitemap: `${baseUrl}/sitemap.xml`,
+  };
+}
+
