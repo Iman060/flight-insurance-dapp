@@ -49,7 +49,7 @@ export function Modal({ isOpen, onClose, title, children, size = 'md', className
       >
         {title && (
           <div className="flex items-center justify-between p-6 border-b border-gray-200 dark:border-slate-700">
-            <h2 id="modal-title" className="text-xl font-semibold text-gray-900 dark:text-slate-100">
+            <h2 id="modal-title" className="text-xl font-semibold text-black dark:text-white">
               {title}
             </h2>
             <button
@@ -57,11 +57,11 @@ export function Modal({ isOpen, onClose, title, children, size = 'md', className
               className="p-1 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-700 transition-colors"
               aria-label="Close modal"
             >
-              <X className="w-5 h-5 text-gray-500 dark:text-slate-400" />
+              <X className="w-5 h-5 text-gray-600 dark:text-gray-300" />
             </button>
           </div>
         )}
-        <div className="p-6 text-gray-900 dark:text-slate-100">{children}</div>
+        <div className="p-6 text-black dark:text-white">{children}</div>
       </div>
     </div>
   );

@@ -59,10 +59,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h1 className="text-5xl font-bold text-gray-900 dark:text-slate-100 mb-6">
+              <h1 className="text-5xl font-bold text-black dark:text-white mb-6">
                 Find Your Perfect Flight
               </h1>
-              <p className="text-xl text-gray-600 dark:text-slate-300 mb-8">
+              <p className="text-xl text-gray-700 dark:text-gray-200 mb-8">
                 Search, compare, and book flights with confidence. Protect your journey with
                 parametric insurance powered by blockchain.
               </p>
@@ -83,11 +83,11 @@ export default function Home() {
       </section>
 
       {/* Features Bento Grid */}
-      <section className="py-20 bg-gray-50 dark:bg-slate-900">
+      <section className="py-20 bg-white dark:bg-slate-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-900 dark:text-slate-100 mb-4">Why Choose Flyy?</h2>
-            <p className="text-lg text-gray-600 dark:text-slate-300">
+            <h2 className="text-3xl font-bold text-black dark:text-white mb-4">Why Choose Flyy?</h2>
+            <p className="text-lg text-gray-700 dark:text-gray-200">
               Everything you need for a worry-free travel experience
             </p>
           </div>

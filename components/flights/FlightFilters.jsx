@@ -50,9 +50,9 @@ export function FlightFilters({ filters, onFilterChange }) {
   return (
     <div className="space-y-6">
       <div>
-        <h3 className="font-semibold text-gray-900 dark:text-slate-100 mb-4">Price Range</h3>
+        <h3 className="font-semibold text-black dark:text-white mb-4">Price Range</h3>
         <div className="space-y-3">
-          <div className="flex items-center justify-between text-sm text-gray-600 dark:text-slate-300 mb-2">
+          <div className="flex items-center justify-between text-sm text-gray-700 dark:text-gray-200 mb-2">
             <span>{formatCurrency(priceRange[0])}</span>
             <span>{formatCurrency(priceRange[1])}</span>
           </div>
@@ -78,7 +78,7 @@ export function FlightFilters({ filters, onFilterChange }) {
       </div>
 
       <div>
-        <h3 className="font-semibold text-gray-900 dark:text-slate-100 mb-4">Airlines</h3>
+        <h3 className="font-semibold text-black dark:text-white mb-4">Airlines</h3>
         <Checklist
           items={airlines}
           checkedItems={filters.airlines || []}

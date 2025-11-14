@@ -18,9 +18,9 @@ export function RadioButton({ options, value, onChange, name, className }) {
             onChange={(e) => onChange?.(e.target.value)}
             className="w-4 h-4 text-primary-600 dark:text-primary-400 focus:ring-primary-500"
           />
-          <span className="text-gray-700 dark:text-slate-300 flex-1">{option.label}</span>
+          <span className="text-black dark:text-white flex-1">{option.label}</span>
           {option.price && (
-            <span className="text-sm font-medium text-gray-900 dark:text-slate-100">
+            <span className="text-sm font-medium text-black dark:text-white">
               {option.price}
             </span>
           )}

@@ -38,7 +38,7 @@ export function FlightSearchForm({ className }) {
             className={`px-4 py-2 rounded-lg font-medium transition-colors ${
               formData.tripType === 'one-way'
                 ? 'bg-primary-600 text-white'
-                : 'bg-gray-100 dark:bg-slate-700 text-gray-700 dark:text-slate-300 hover:bg-gray-200 dark:hover:bg-slate-600'
+                : 'bg-gray-100 dark:bg-slate-700 text-black dark:text-white hover:bg-gray-200 dark:hover:bg-slate-600'
             }`}
           >
             One-way
@@ -49,7 +49,7 @@ export function FlightSearchForm({ className }) {
             className={`px-4 py-2 rounded-lg font-medium transition-colors ${
               formData.tripType === 'round-trip'
                 ? 'bg-primary-600 text-white'
-                : 'bg-gray-100 dark:bg-slate-700 text-gray-700 dark:text-slate-300 hover:bg-gray-200 dark:hover:bg-slate-600'
+                : 'bg-gray-100 dark:bg-slate-700 text-black dark:text-white hover:bg-gray-200 dark:hover:bg-slate-600'
             }`}
           >
             Round-trip

@@ -92,7 +92,7 @@ function SearchResults() {
   );
 
   return (
-    <div className="min-h-screen py-8">
+    <div className="min-h-screen py-8 bg-white dark:bg-slate-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Breadcrumbs
           items={[
@@ -106,7 +106,7 @@ function SearchResults() {
           {/* Filters Sidebar */}
           <aside className="lg:sticky lg:top-20 h-fit">
             <div className="bg-white dark:bg-slate-800 rounded-lg border border-gray-200 dark:border-slate-700 p-6">
-              <h2 className="text-lg font-semibold text-gray-900 dark:text-slate-100 mb-6">Filters</h2>
+              <h2 className="text-lg font-semibold text-black dark:text-white mb-6">Filters</h2>
               <FlightFilters filters={filters} onFilterChange={setFilters} />
             </div>
           </aside>
@@ -114,13 +114,13 @@ function SearchResults() {
           {/* Results */}
           <div className="lg:col-span-3">
             <div className="flex items-center justify-between mb-6">
-              <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">
+              <h1 className="text-2xl font-bold text-black dark:text-white">
                 {filteredFlights.length} flights found
               </h1>
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="px-4 py-2 border border-gray-300 dark:border-slate-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 bg-white dark:bg-slate-700 text-gray-900 dark:text-slate-100"
+                className="px-4 py-2 border border-gray-300 dark:border-slate-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 bg-white dark:bg-slate-700 text-black dark:text-white"
               >
                 <option value="cheapest">Cheapest</option>
                 <option value="fastest">Fastest</option>
@@ -144,7 +144,7 @@ function SearchResults() {
                 ))
               ) : (
                 <div className="text-center py-12">
-                  <p className="text-gray-600 dark:text-slate-300">No flights found matching your criteria.</p>
+                  <p className="text-gray-700 dark:text-gray-200">No flights found matching your criteria.</p>
                 </div>
               )}
             </div>

@@ -29,9 +29,9 @@ export function Checklist({ items, checkedItems = [], onToggle, className }) {
             >
               {isChecked && <Check className="w-3 h-3 text-white" />}
             </div>
-            <span className="text-gray-700 dark:text-slate-300 flex-1">{item.label}</span>
+            <span className="text-black dark:text-white flex-1">{item.label}</span>
             {item.count !== undefined && (
-              <span className="text-sm text-gray-500 dark:text-slate-400">({item.count})</span>
+              <span className="text-sm text-gray-600 dark:text-gray-300">({item.count})</span>
             )}
           </label>
         );

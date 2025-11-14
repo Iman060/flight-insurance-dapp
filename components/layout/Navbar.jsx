@@ -12,19 +12,19 @@ export function Navbar() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex items-center gap-2">
             <Plane className="w-6 h-6 text-primary-600 dark:text-primary-400" />
-            <span className="text-xl font-bold text-gray-900 dark:text-slate-100">Flyy</span>
+            <span className="text-xl font-bold text-black dark:text-white">Flyy</span>
           </Link>
           
           <div className="hidden md:flex items-center gap-8">
             <Link
               href="/"
-              className="text-gray-700 dark:text-slate-300 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium"
+              className="text-black dark:text-white hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium"
             >
               Search Flights
             </Link>
             <Link
               href="/insurance"
-              className="text-gray-700 dark:text-slate-300 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium"
+              className="text-black dark:text-white hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium"
             >
               Insurance
             </Link>

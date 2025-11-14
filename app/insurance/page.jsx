@@ -116,42 +116,42 @@ export default function InsurancePage() {
             <div className="bg-white dark:bg-slate-800 p-6 rounded-lg border border-gray-200 dark:border-slate-700">
               <div className="flex items-center gap-3 mb-2">
                 <DollarSign className="w-6 h-6 text-primary-600 dark:text-primary-400" />
-                <h3 className="font-semibold text-gray-900 dark:text-slate-100">Pool Reserves</h3>
+                <h3 className="font-semibold text-black dark:text-white">Pool Reserves</h3>
               </div>
-              <p className="text-3xl font-bold text-gray-900 dark:text-slate-100">$125,000</p>
-              <p className="text-sm text-gray-600 dark:text-slate-300 mt-1">Total coverage available</p>
+              <p className="text-3xl font-bold text-black dark:text-white">$125,000</p>
+              <p className="text-sm text-gray-700 dark:text-gray-200 mt-1">Total coverage available</p>
             </div>
 
             <div className="bg-white dark:bg-slate-800 p-6 rounded-lg border border-gray-200 dark:border-slate-700">
               <div className="flex items-center gap-3 mb-2">
                 <FileText className="w-6 h-6 text-primary-600" />
-                <h3 className="font-semibold text-gray-900 dark:text-slate-100">Active Policies</h3>
+                <h3 className="font-semibold text-black dark:text-white">Active Policies</h3>
               </div>
-              <p className="text-3xl font-bold text-gray-900 dark:text-slate-100">{policies.length}</p>
-              <p className="text-sm text-gray-600 dark:text-slate-300 mt-1">Policies in force</p>
+              <p className="text-3xl font-bold text-black dark:text-white">{policies.length}</p>
+              <p className="text-sm text-gray-700 dark:text-gray-200 mt-1">Policies in force</p>
             </div>
 
             <div className="bg-white dark:bg-slate-800 p-6 rounded-lg border border-gray-200 dark:border-slate-700">
               <div className="flex items-center gap-3 mb-2">
                 <CheckCircle className="w-6 h-6 text-primary-600" />
-                <h3 className="font-semibold text-gray-900 dark:text-slate-100">Total Payouts</h3>
+                <h3 className="font-semibold text-black dark:text-white">Total Payouts</h3>
               </div>
-              <p className="text-3xl font-bold text-gray-900 dark:text-slate-100">
+              <p className="text-3xl font-bold text-black dark:text-white">
                 {formatCurrency((claims || []).reduce((sum, claim) => sum + (claim?.payoutAmount || 0), 0))}
               </p>
-              <p className="text-sm text-gray-600 dark:text-slate-300 mt-1">All-time payouts</p>
+              <p className="text-sm text-gray-700 dark:text-gray-200 mt-1">All-time payouts</p>
             </div>
           </div>
 
           <div className="bg-white dark:bg-slate-800 p-6 rounded-lg border border-gray-200 dark:border-slate-700">
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-slate-100 mb-4">How It Works</h3>
+            <h3 className="text-lg font-semibold text-black dark:text-white mb-4">How It Works</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="text-center">
                 <div className="w-12 h-12 bg-primary-100 dark:bg-primary-900 rounded-full flex items-center justify-center mx-auto mb-3">
                   <span className="text-primary-600 dark:text-primary-400 font-bold">1</span>
                 </div>
-                <h4 className="font-semibold text-gray-900 dark:text-slate-100 mb-2">Purchase Policy</h4>
-                <p className="text-sm text-gray-600 dark:text-slate-300">
+                <h4 className="font-semibold text-black dark:text-white mb-2">Purchase Policy</h4>
+                <p className="text-sm text-gray-700 dark:text-gray-200">
                   Buy parametric insurance for your flight. Receive an NFT representing your policy.
                 </p>
               </div>
@@ -159,8 +159,8 @@ export default function InsurancePage() {
                 <div className="w-12 h-12 bg-primary-100 dark:bg-primary-900 rounded-full flex items-center justify-center mx-auto mb-3">
                   <span className="text-primary-600 dark:text-primary-400 font-bold">2</span>
                 </div>
-                <h4 className="font-semibold text-gray-900 dark:text-slate-100 mb-2">Oracle Monitoring</h4>
-                <p className="text-sm text-gray-600 dark:text-slate-300">
+                <h4 className="font-semibold text-black dark:text-white mb-2">Oracle Monitoring</h4>
+                <p className="text-sm text-gray-700 dark:text-gray-200">
                   Our oracle network monitors your flight status in real-time.
                 </p>
               </div>
@@ -168,8 +168,8 @@ export default function InsurancePage() {
                 <div className="w-12 h-12 bg-primary-100 dark:bg-primary-900 rounded-full flex items-center justify-center mx-auto mb-3">
                   <span className="text-primary-600 dark:text-primary-400 font-bold">3</span>
                 </div>
-                <h4 className="font-semibold text-gray-900 dark:text-slate-100 mb-2">Automatic Payout</h4>
-                <p className="text-sm text-gray-600 dark:text-slate-300">
+                <h4 className="font-semibold text-black dark:text-white mb-2">Automatic Payout</h4>
+                <p className="text-sm text-gray-700 dark:text-gray-200">
                   If your flight is delayed, receive automatic payout to your wallet.
                 </p>
               </div>
@@ -188,25 +188,25 @@ export default function InsurancePage() {
               <div key={policy.id} className="bg-white dark:bg-slate-800 p-6 rounded-lg border border-gray-200 dark:border-slate-700">
                 <div className="flex items-start justify-between">
                   <div>
-                    <h3 className="font-semibold text-gray-900 dark:text-slate-100 mb-2">
+                    <h3 className="font-semibold text-black dark:text-white mb-2">
                       Flight {policy.flightNumber}
                     </h3>
-                    <p className="text-sm text-gray-600 dark:text-slate-300">
+                    <p className="text-sm text-gray-700 dark:text-gray-200">
                       {policy.origin} → {policy.destination}
                     </p>
-                    <p className="text-sm text-gray-600 dark:text-slate-300">
+                    <p className="text-sm text-gray-700 dark:text-gray-200">
                       Departure: {formatDate(policy.departureTime)}
                     </p>
                     <div className="mt-4 space-y-1">
-                      <p className="text-sm text-gray-700 dark:text-slate-300">
+                      <p className="text-sm text-black dark:text-white">
                         <span className="font-medium">Coverage:</span> Payout if delay &gt;{' '}
                         {policy.coverage.delayThreshold} minutes
                       </p>
-                      <p className="text-sm text-gray-700 dark:text-slate-300">
+                      <p className="text-sm text-black dark:text-white">
                         <span className="font-medium">Max Payout:</span>{' '}
                         {formatCurrency(policy.coverage.maxPayout)}
                       </p>
-                      <p className="text-sm text-gray-700 dark:text-slate-300">
+                      <p className="text-sm text-black dark:text-white">
                         <span className="font-medium">Status:</span>{' '}
                         <span className="capitalize">{policy.status}</span>
                       </p>
@@ -216,9 +216,9 @@ export default function InsurancePage() {
                     <p className="text-2xl font-bold text-primary-600 dark:text-primary-400">
                       {formatCurrency(policy.premium)}
                     </p>
-                    <p className="text-sm text-gray-600 dark:text-slate-300">Premium Paid</p>
+                    <p className="text-sm text-gray-700 dark:text-gray-200">Premium Paid</p>
                     {policy.nftTokenId && (
-                      <p className="text-xs text-gray-500 dark:text-slate-400 mt-2">
+                      <p className="text-xs text-gray-600 dark:text-gray-300 mt-2">
                         NFT: #{policy.nftTokenId}
                       </p>
                     )}
@@ -228,7 +228,7 @@ export default function InsurancePage() {
             ))
           ) : (
             <div className="text-center py-12 bg-white dark:bg-slate-800 rounded-lg border border-gray-200 dark:border-slate-700">
-              <p className="text-gray-600 dark:text-slate-300">No policies found. Purchase your first policy above.</p>
+              <p className="text-gray-700 dark:text-gray-200">No policies found. Purchase your first policy above.</p>
             </div>
           )}
         </div>
@@ -244,21 +244,21 @@ export default function InsurancePage() {
               <div key={claim.id} className="bg-white dark:bg-slate-800 p-6 rounded-lg border border-gray-200 dark:border-slate-700">
                 <div className="flex items-start justify-between">
                   <div>
-                    <h3 className="font-semibold text-gray-900 dark:text-slate-100 mb-2">
+                    <h3 className="font-semibold text-black dark:text-white mb-2">
                       Flight {claim.flightNumber}
                     </h3>
-                    <p className="text-sm text-gray-600 dark:text-slate-300">
+                    <p className="text-sm text-gray-700 dark:text-gray-200">
                       Delay: {claim.delayMinutes} minutes
                     </p>
-                    <p className="text-sm text-gray-600 dark:text-slate-300">
+                    <p className="text-sm text-gray-700 dark:text-gray-200">
                       Date: {formatDate(claim.claimDate)}
                     </p>
-                    <p className="text-sm text-gray-700 dark:text-slate-300">
+                    <p className="text-sm text-black dark:text-white">
                       <span className="font-medium">Status:</span>{' '}
                       <span className="capitalize text-green-600 dark:text-green-400">{claim.status}</span>
                     </p>
                     {claim.transactionHash && (
-                      <p className="text-xs text-gray-500 dark:text-slate-400 mt-2 font-mono">
+                      <p className="text-xs text-gray-600 dark:text-gray-300 mt-2 font-mono">
                         TX: {claim.transactionHash.slice(0, 20)}...
                       </p>
                     )}
@@ -267,14 +267,14 @@ export default function InsurancePage() {
                     <p className="text-2xl font-bold text-green-600 dark:text-green-400">
                       {formatCurrency(claim.payoutAmount)}
                     </p>
-                    <p className="text-sm text-gray-600 dark:text-slate-300">Payout Amount</p>
+                    <p className="text-sm text-gray-700 dark:text-gray-200">Payout Amount</p>
                   </div>
                 </div>
               </div>
             ))
           ) : (
             <div className="text-center py-12 bg-white dark:bg-slate-800 rounded-lg border border-gray-200 dark:border-slate-700">
-              <p className="text-gray-600 dark:text-slate-300">No payout history yet.</p>
+              <p className="text-gray-700 dark:text-gray-200">No payout history yet.</p>
             </div>
           )}
         </div>
@@ -290,26 +290,26 @@ export default function InsurancePage() {
               <div key={event.id} className="bg-white dark:bg-slate-800 p-6 rounded-lg border border-gray-200 dark:border-slate-700">
                 <div className="flex items-start justify-between">
                   <div>
-                    <h3 className="font-semibold text-gray-900 dark:text-slate-100 mb-2">
+                    <h3 className="font-semibold text-black dark:text-white mb-2">
                       Flight {event.flightNumber}
                     </h3>
-                    <p className="text-sm text-gray-600 dark:text-slate-300">
+                    <p className="text-sm text-gray-700 dark:text-gray-200">
                       Event: <span className="capitalize">{event.eventType}</span>
                     </p>
-                    <p className="text-sm text-gray-600 dark:text-slate-300">
+                    <p className="text-sm text-gray-700 dark:text-gray-200">
                       Delay: {event.delayMinutes} minutes
                     </p>
-                    <p className="text-sm text-gray-600 dark:text-slate-300">
+                    <p className="text-sm text-gray-700 dark:text-gray-200">
                       Time: {formatDate(event.timestamp)}
                     </p>
-                    <p className="text-sm text-gray-700 dark:text-slate-300">
+                    <p className="text-sm text-black dark:text-white">
                       <span className="font-medium">Confirmed:</span>{' '}
                       <span className={event.confirmed ? 'text-green-600 dark:text-green-400' : 'text-yellow-600 dark:text-yellow-400'}>
                         {event.confirmed ? 'Yes' : 'Pending'}
                       </span>
                     </p>
                     {event.transactionHash && (
-                      <p className="text-xs text-gray-500 dark:text-slate-400 mt-2 font-mono">
+                      <p className="text-xs text-gray-600 dark:text-gray-300 mt-2 font-mono">
                         TX: {event.transactionHash.slice(0, 20)}...
                       </p>
                     )}
@@ -319,7 +319,7 @@ export default function InsurancePage() {
             ))
           ) : (
             <div className="text-center py-12 bg-white dark:bg-slate-800 rounded-lg border border-gray-200 dark:border-slate-700">
-              <p className="text-gray-600 dark:text-slate-300">No oracle events yet.</p>
+              <p className="text-gray-700 dark:text-gray-200">No oracle events yet.</p>
             </div>
           )}
         </div>
@@ -328,7 +328,7 @@ export default function InsurancePage() {
   ];
 
   return (
-    <div className="min-h-screen py-8">
+    <div className="min-h-screen py-8 bg-white dark:bg-slate-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Breadcrumbs
           items={[
@@ -338,10 +338,10 @@ export default function InsurancePage() {
         />
 
         <div className="mb-8">
-          <h1 className="text-4xl font-bold text-gray-900 dark:text-slate-100 mb-4">
+          <h1 className="text-4xl font-bold text-black dark:text-white mb-4">
             Parametric Flight Delay Insurance
           </h1>
-          <p className="text-lg text-gray-600 dark:text-slate-300 max-w-3xl">
+          <p className="text-lg text-gray-700 dark:text-gray-200 max-w-3xl">
             Protect your flights with blockchain-powered parametric insurance. Get automatic
             payouts when your flight is delayed—no claims process required.
           </p>
@@ -368,12 +368,12 @@ export default function InsurancePage() {
         <Tabs items={tabs} defaultTab="overview" className="mb-12" />
 
         <div className="bg-white dark:bg-slate-800 rounded-lg border border-gray-200 dark:border-slate-700 p-8 mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-slate-100 mb-6">Pricing</h2>
+          <h2 className="text-2xl font-bold text-black dark:text-white mb-6">Pricing</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="border border-gray-200 dark:border-slate-700 rounded-lg p-6 bg-white dark:bg-slate-800">
-              <h3 className="font-semibold text-gray-900 dark:text-slate-100 mb-2">Basic</h3>
-              <p className="text-3xl font-bold text-gray-900 dark:text-slate-100 mb-4">$15</p>
-              <ul className="space-y-2 text-sm text-gray-600 dark:text-slate-300">
+              <h3 className="font-semibold text-black dark:text-white mb-2">Basic</h3>
+              <p className="text-3xl font-bold text-black dark:text-white mb-4">$15</p>
+              <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-200">
                 <li>60 min delay threshold</li>
                 <li>$3 per minute payout</li>
                 <li>Max $300 payout</li>
@@ -383,18 +383,18 @@ export default function InsurancePage() {
               <span className="absolute top-4 right-4 bg-primary-600 dark:bg-primary-500 text-white text-xs px-2 py-1 rounded">
                 Popular
               </span>
-              <h3 className="font-semibold text-gray-900 dark:text-slate-100 mb-2">Standard</h3>
-              <p className="text-3xl font-bold text-gray-900 dark:text-slate-100 mb-4">$25</p>
-              <ul className="space-y-2 text-sm text-gray-600 dark:text-slate-300">
+              <h3 className="font-semibold text-black dark:text-white mb-2">Standard</h3>
+              <p className="text-3xl font-bold text-black dark:text-white mb-4">$25</p>
+              <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-200">
                 <li>60 min delay threshold</li>
                 <li>$5 per minute payout</li>
                 <li>Max $500 payout</li>
               </ul>
             </div>
             <div className="border border-gray-200 dark:border-slate-700 rounded-lg p-6 bg-white dark:bg-slate-800">
-              <h3 className="font-semibold text-gray-900 dark:text-slate-100 mb-2">Premium</h3>
-              <p className="text-3xl font-bold text-gray-900 dark:text-slate-100 mb-4">$40</p>
-              <ul className="space-y-2 text-sm text-gray-600 dark:text-slate-300">
+              <h3 className="font-semibold text-black dark:text-white mb-2">Premium</h3>
+              <p className="text-3xl font-bold text-black dark:text-white mb-4">$40</p>
+              <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-200">
                 <li>30 min delay threshold</li>
                 <li>$10 per minute payout</li>
                 <li>Max $1,000 payout</li>
@@ -404,7 +404,7 @@ export default function InsurancePage() {
         </div>
 
         <div className="bg-white dark:bg-slate-800 rounded-lg border border-gray-200 dark:border-slate-700 p-8">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-slate-100 mb-6">Frequently Asked Questions</h2>
+          <h2 className="text-2xl font-bold text-black dark:text-white mb-6">Frequently Asked Questions</h2>
           <Accordion items={faqItems} />
         </div>
       </div>
@@ -415,12 +415,12 @@ export default function InsurancePage() {
         title="Purchase Insurance Policy"
       >
         <div className="space-y-4">
-          <p className="text-gray-600 dark:text-slate-300">
+          <p className="text-gray-700 dark:text-gray-200">
             Select a flight and coverage level to purchase your policy.
           </p>
           {!isConnected && (
             <div className="bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg p-4">
-              <p className="text-sm text-yellow-800 dark:text-yellow-300">
+              <p className="text-sm text-yellow-800 dark:text-yellow-200">
                 Please connect your wallet to purchase a policy.
               </p>
             </div>

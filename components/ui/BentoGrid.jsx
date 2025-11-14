@@ -18,12 +18,12 @@ export function BentoGrid({ items, className }) {
             <div className="mb-4 text-primary-600 dark:text-primary-400">{item.icon}</div>
           )}
           {item.title && (
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-slate-100 mb-2">
+            <h3 className="text-lg font-semibold text-black dark:text-white mb-2">
               {item.title}
             </h3>
           )}
           {item.description && (
-            <p className="text-gray-600 dark:text-slate-300">{item.description}</p>
+            <p className="text-gray-700 dark:text-gray-200">{item.description}</p>
           )}
           {item.content && <div className="mt-4">{item.content}</div>}
         </div>

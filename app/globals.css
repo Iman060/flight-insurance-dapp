@@ -2,22 +2,22 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #000000;
   --card-bg: #ffffff;
   --card-border: #e5e7eb;
-  --text-primary: #111827;
-  --text-secondary: #6b7280;
-  --text-muted: #9ca3af;
+  --text-primary: #000000;
+  --text-secondary: #374151;
+  --text-muted: #6b7280;
 }
 
 .dark {
   --background: #0f172a;
-  --foreground: #f1f5f9;
+  --foreground: #ffffff;
   --card-bg: #1e293b;
   --card-border: #334155;
-  --text-primary: #f1f5f9;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
+  --text-primary: #ffffff;
+  --text-secondary: #e2e8f0;
+  --text-muted: #cbd5e1;
 }
 
 @theme inline {

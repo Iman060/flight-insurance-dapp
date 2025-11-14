@@ -35,10 +35,10 @@ export function Accordion({ items, allowMultiple = false }) {
               aria-expanded={isOpen}
               aria-controls={`accordion-content-${index}`}
             >
-              <span className="font-semibold text-gray-900 dark:text-slate-100">{item.title}</span>
+              <span className="font-semibold text-black dark:text-white">{item.title}</span>
               <ChevronDown
                 className={cn(
-                  'w-5 h-5 text-gray-500 dark:text-slate-400 transition-transform',
+                  'w-5 h-5 text-gray-600 dark:text-gray-300 transition-transform',
                   isOpen && 'transform rotate-180'
                 )}
               />
@@ -46,7 +46,7 @@ export function Accordion({ items, allowMultiple = false }) {
             {isOpen && (
               <div
                 id={`accordion-content-${index}`}
-                className="p-4 pt-0 text-gray-600 dark:text-slate-300"
+                className="p-4 pt-0 text-gray-700 dark:text-gray-200"
               >
                 {item.content}
               </div>

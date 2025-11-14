@@ -42,11 +42,11 @@ export default function RootLayout({ children }) {
           }}
         />
       </head>
-      <body className="antialiased bg-white dark:bg-slate-900 text-gray-900 dark:text-slate-100 transition-colors">
+      <body className="antialiased bg-white dark:bg-slate-900 text-black dark:text-white transition-colors">
         <ThemeProvider>
           <Web3Provider>
             <Navbar />
-            <main className="min-h-screen bg-gray-50 dark:bg-slate-900">
+            <main className="min-h-screen bg-white dark:bg-slate-900">
               {children}
             </main>
             <ToastContainer />
